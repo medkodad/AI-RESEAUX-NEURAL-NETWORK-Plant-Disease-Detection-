@@ -33,3 +33,6 @@ comme le mildiou, l'alternariose, la tache bactérienne ou le virus de la mosaï
 ### Technologies
 
 Python · TensorFlow / Keras · TensorFlow Datasets · scikit-learn · pandas · matplotlib
+
+
+<img width="2080" height="1170" alt="image" src="https://github.com/user-attachments/assets/9ea8a669-c630-4355-a173-7ec24c13351a" />
